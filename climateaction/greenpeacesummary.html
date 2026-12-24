@@ -14,12 +14,23 @@
 		
 	</head>
     <body>
-    <ul>
-		<li><a href="../climateaction.html">Home</a></li>
-		<li><a href="../climateaction/postitscatagorised.html">PostITs High Impact (JoinTheShift)</a></li>
-		<li><a href="../climateaction/resiliencelinks.html">Resilience Links</a></li>
-		<li><a href="../climateaction/postitdata.html">PostITs Data</a></li>
-	</ul>
+   
+<div id="header-wrapper" class="page-nav">
+    <header id="header" class="container">
+		<nav id="nav">
+			<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+			<ul id="nav-links">
+				
+				<li><a href="../climateaction.html">Home</a></li>
+				<li><a href="postitscatagorised.html">PostITs vs JoinTheShift</a></li>
+				<li><a href="resiliencelinks.html">Resilience Links</a></li>
+				<li><a href="postitdata.html">PostITs Data</a></li>
+				
+			</ul>
+		</nav>
+	</header>
+</div>
+
 
 		<div class="page-h2">PostIT ideas compared against Top 10 Climate Actions</div>
     <div class="page-text">
@@ -34,10 +45,19 @@ The authors urge the public to contribute by adopting the carbon-cutting measure
 The report can be found here <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ab8589">Scientific Study </a>
 </div>
 
-     <div>
-              <a href="#" class="image fit"><img src="../images/climateaction/greenpeacecarbonfree.png" 
-								 alt="" /></a>
-     </div>
+<div>
+  <a href="#" class="image fit"><img src="../images/climateaction/greenpeacecarbonfree.png" 
+ alt="" /></a>
+</div>
 
-    </body>
-    </html>
+<script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+</script>
+
+</body>
+</html>

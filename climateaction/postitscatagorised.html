@@ -13,12 +13,20 @@
 		
 	</head>
 	<body>
-     <ul>
-		<li><a href="../climateaction.html">Home</a></li>
-		<li><a href="../climateaction/greenpeacesummary.html">PostITs High Impact (Scientific Research)</a></li>
-		<li><a href="../climateaction/resiliencelinks.html">Resilience Links</a></li>
-		<li><a href="../climateaction/postitdata.html">Post IT data</a></li>
-	</ul>
+    
+    <div id="header-wrapper" class="page-nav">
+      <header id="header" class="container">
+	    <nav id="nav">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+			<ul id="nav-links">
+		    	<li><a href="../climateaction.html">Home</a></li>
+				<li><a href="resiliencelinks.html">Resilience Links</a></li>
+				<li><a href="greenpeacesummary.html">PostITs vs Scientific Research</a></li>
+				<li><a href="postitdata.html" postitdata.html">PostITs Data</a></li>
+			</ul>
+		</nav>
+	  </header>
+    </div>
         <!-- Section 3: Projects -->
         <h2 class="section-heading text-touse">Feedback from People's Emergency Briefing Film shown in Hexham</h2>
        <!--   <p>Total number of ideas 431,  pie chart expressed as a percentage of that category mentioned</p> -->
@@ -424,7 +432,14 @@
 
          </div> <!-- End row -->
 
-
+    <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+   </script>
          
     </body>
     </html>

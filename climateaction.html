@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Hexham Net Zero</title>
+		<title>Hexham Climate Action</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="pages/assets/css/main.css" />
@@ -18,42 +18,35 @@
 	</head>
 	<body class="is-preload homepage">
 
-    <ul>
-		<li><a href="#home">Home</a></li>
-		<li><a href="climateaction/postitscatagorised.html">PostITs High Impact (JoinTheShift)</a></li>
-		<li><a href="climateaction/greenpeacesummary.html">PostITs High Impact (Scientific Research)</a></li>
-		<li><a href="climateaction/resiliencelinks.html">Resilience Links</a></li>
-		<li><a href="climateaction/postitdata.html">PostIT Data</a></li>
-	</ul>
-			
 
-        <!--
-				<div id="header-wrapper">
-					<header id="header" class="container">
-
-										 
-							<nav id="nav">
-								<ul>
-									
-									<li class="current"><a href="index.html">Welcome</a></li>
-									
-									<li>
-										<a href="#">Menu</a>
-										<ul>
-											<li><a href="#">Lorem ipsum dolor</a></li>
-											<li><a href="#">Magna phasellus</a></li>
-											<li><a href="hex2cor.html">Tyne Valley Greenway</a></li>
-										</ul>
-									</li>
-									
-								</ul>
-							</nav>
+       
+	<div id="header-wrapper" class="page-nav">
+    	<header id="header" class="container">
+		<nav id="nav">
+			<ul>
+				<li class="current"><a href="">Home</a></li>				
+				<li><a href="climateaction/postitscatagorised.html">PostITs vs JoinTheShift</a></li>
+				<li><a href="climateaction/greenpeacesummary.html">PostITs vs Sci.Research</a></li>
+				<li><a href="climateaction/resiliencelinks.html">Resilience Links</a></li>
+				<li><a href="climateaction/postitdata.html">PostITs Data</a></li>
+				<!-- 					
+				<li>
+					<a href="#">Menu</a>
+					<ul>
+						<li><a href="#">Lorem ipsum dolor</a></li>
+						<li><a href="#">Magna phasellus</a></li>
+						<li><a href="hex2cor.html">Tyne Valley Greenway</a></li>
+					</ul>
+				</li>
+			-->
+			</ul>
+		</nav>
 					
                         
-					</header>
-				</div>
-	           -->	
-        	
+		</header>
+	</div>
+	         
+       <br/>
 		<div id="page-wrapper">
 
 
@@ -245,12 +238,22 @@
 			
 		<!-- Scripts -->
 
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<script src="pages/assets/js/jquery.min.js"></script>
+			<script src="pages/assets/js/jquery.dropotron.min.js"></script>
+			<script src="pages/assets/js/browser.min.js"></script>
+			<script src="pages/assets/js/breakpoints.min.js"></script>
+			<script src="pages/assets/js/util.js"></script>
+			<script src="pages/assets/js/main.js"></script>
+       
+			<script>
+			const toggle = document.querySelector('.nav-toggle');
+			const menu = document.getElementById('site-menu');
+			toggle.addEventListener('click', () => {
+				const open = menu.classList.toggle('is-open');
+				toggle.setAttribute('aria-expanded', open);
+			});
+           </script>
+
 
 	</body>
 </html>
