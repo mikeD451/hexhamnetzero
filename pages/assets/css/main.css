@@ -67,6 +67,18 @@ tr:nth-child(even) {
   background-color: #D6EEEE;
 }
 
+.text-touse {
+    font-family: proxima-nova,sans-serif;  
+
+}
+
+.column-12 {
+    width: calc(64% + 82px);     /* 5 boxes (5 x 13%, minus the last 1% margin) + label (80px + 2px margin) */
+    margin: 0 auto 30px;         /* centred, like the rows below */
+    padding: 0;
+    display: block;
+}
+
 
 blockquote, q {
 	quotes: none;
@@ -1520,7 +1532,13 @@ input, select, textarea {
 						}
 
 		}
-
+.section-heading-margin-narrow {
+    text-align: center;
+    color: #102C4E;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 35px;
+}
 /* Section/Article */
 
 	section, article {
